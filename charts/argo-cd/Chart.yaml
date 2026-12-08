@@ -6,6 +6,6 @@ kubeVersion: '>=1.16.0-0'
 description: Argo-CD
 dependencies:
   - name: "argo-cd"
-    version: "7.9.1"
+    version: "9.3.7"
     # https://github.com/argoproj/argo-helm/tree/main/charts/argo-cd
     repository: "https://argoproj.github.io/argo-helm"

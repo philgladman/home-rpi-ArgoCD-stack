@@ -25418,12 +25418,10 @@ spec:
         volumeMounts:
         - mountPath: /var/run/argocd
           name: var-files
-      - args:
-        - echo "Installing KSOPS..."; mv ksops /custom-tools/; mv $GOPATH/bin/kustomize
-          /custom-tools/; echo "Done.";
-        command:
-        - /bin/sh
-        - -c
+      - command:
+        - /usr/local/bin/ksops
+        - install
+        - /custom-tools
         image: viaductoss/ksops:v4.5.1
         name: install-ksops
         volumeMounts:
